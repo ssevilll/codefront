@@ -1,0 +1,589 @@
+a {
+    text-decoration: none;
+}
+
+h3 {
+    font-size: 30px;
+}
+
+h5 {
+    font-size: 18px;
+}
+
+p {
+    font-size: 20px;
+}
+
+.header-socials a {
+    color: black;
+}
+
+.header-navbar a {
+    color: black;
+}
+
+.header-navbar li {
+    margin-right: 20px;
+    list-style: none;
+    max-width: 100px;
+}
+
+.header-navbar>ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0;     
+    margin-top: 0;      
+    list-style: none;
+    flex-wrap: nowrap;
+}
+
+
+
+
+.header-navbar li:hover {
+    color: cadetblue;
+
+}
+
+.header-socials li {
+    display: inline;
+    list-style: none;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-subline {
+    display: none;
+    position: absolute;
+    background-color: white;
+    padding: 10px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.dropdown:hover .dropdown-subline {
+    display: block;
+    color: cadetblue;
+}
+
+.dropdown-subline li {
+    display: block;
+    width: 300px;
+    padding: 10px 30px;
+}
+
+.dropdown-subline a {
+    display: block;
+}
+
+.dropdown-subline a:hover {
+    background-color: lightgray;
+    color: cadetblue;
+}
+
+.dropdown1-subline {
+    display: none;
+    position: absolute;
+    background-color: white;
+    padding: 10px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    left: 160px;
+}
+
+.dropdown1:hover .dropdown1-subline {
+    display: block;
+    color: cadetblue;
+}
+
+.dropdown1 {
+    position: relative;
+}
+
+.hero .hero-intro-img img {
+    width: 80%;
+    height: 80%;
+}
+
+.hero {
+    background-image: url('https://bootstrapmade.com/content/demo/Scaffold/assets/img/hero-bg.png');
+}
+
+.hero-intro-text a {
+    text-decoration: none;
+}
+
+.hero-intro-text .intro-link1 {
+    display: inline-block;
+    padding: 10px 30px;
+    background-color: #009cea;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.hero-intro-text .intro-link2 {
+    display: inline-block;
+    padding: 10px 30px;
+    color: #000000;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.hero-intro {
+    margin-top: 20px;
+    padding-top: 10px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.hero-intro-text {
+    align-content: center;
+    align-items: center;
+    max-width: 80%;
+    text-align: center;
+}
+
+.about .link {
+    display: inline-block;
+    padding: 10px 30px;
+    background-color: #009cea;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.about {
+    margin-top: 20px;
+    padding-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(127, 255, 212, 0.1);
+
+}
+
+.about-text {
+    align-content: center;
+    align-items: center;
+    max-width: 70%;
+}
+
+.about-img img {
+    width: 80%;
+    height: 80%;
+}
+
+.services {
+    margin-top: 20px;
+    padding-top: 10px;
+}
+
+.services-text {
+    max-width: 70%;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.services-text hr {
+    width: 50px;
+    position: relative;
+    border: 1.5px solid #009cea;
+}
+
+.services-items {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+}
+
+.services-item {
+    margin: 10px;
+    background-color: white;
+    text-align: center;
+    max-width: 300px;
+}
+
+
+.portfolio {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding: 50px 0;
+
+}
+
+.portfolio-text hr {
+    width: 100px;
+    position: relative;
+    border: 1.5px solid #009cea;
+}
+
+.portfolio-sections ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    list-style: none;
+    font-size: 20px;
+}
+
+.portfolio-item {
+    width: 250px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.portfolio-items {
+      grid-template-columns: repeat(3, 1fr); 
+    display: grid;
+    gap: 20px;
+    justify-items: center;
+
+}
+
+.item1 {
+    background-image: url("https://bootstrapmade.com/content/demo/Scaffold/assets/img/portfolio/app-1.jpg");
+}
+
+.item2 {
+    background-image: url("https://bootstrapmade.com/content/demo/Scaffold/assets/img/portfolio/app-2.jpg");
+}
+
+.item3 {
+    background-image: url("https://bootstrapmade.com/content/demo/Scaffold/assets/img/portfolio/product-1.jpg");
+}
+
+.item4 {
+    background-image: url("https://bootstrapmade.com/content/demo/Scaffold/assets/img/portfolio/branding-1.jpg");
+}
+
+.item5 {
+    background-image: url("https://bootstrapmade.com/content/demo/Scaffold/assets/img/portfolio/product-2.jpg");
+}
+
+.item6 {
+    background-image: url("https://bootstrapmade.com/content/demo/Scaffold/assets/img/portfolio/books-1.jpg");
+}
+
+.overlay-item-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 10px 20px;
+    color: white;
+}
+
+.portfolio-overlay-item {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+
+    opacity: 0;
+}
+
+.portfolio-item:hover .portfolio-overlay-item {
+    opacity: 1;
+}
+
+
+.portfolio-overlay-item span {
+    position: relative;
+    top: 5%;
+    left: -35%;
+    transform: translate(-50%, -50%);
+    background-color: #009cea;
+    border-radius: 3px;
+    padding: 5px;
+}
+
+.portfolio-overlay-item p {
+    position: absolute;
+    bottom: 2px;
+    text-align: center;
+    left: 50%;
+    color: white;
+    transform: translateX(-50%);
+}
+
+
+.team {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.team-text hr {
+    width: 100px;
+    position: relative;
+    border: 1.5px solid #009cea;
+}
+
+.team-members {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+
+.team-member {
+    width: 350px;
+    height: 250px;
+    text-align: center;
+}
+
+.team-member img {
+    width: 100%;
+    height: 100%;
+}
+
+.team-member .socials i{
+    color: black;
+}
+
+.team-member-details{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.pricing {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding: 50px 0;
+
+}
+
+.pricing-text hr {
+    width: 100px;
+    position: relative;
+    border: 1.5px solid #009cea;
+}
+
+.pricing-items {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+
+.pricing-item {
+    width: 300px;
+    height: 400px;
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+}
+
+.pricing-item h4 {
+    margin-top: 20px;
+}
+
+.pricing-item .price {
+    font-size: 30px;
+    color: #009cea;
+    margin: 20px 0;
+}
+
+.pricing-item ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.pricing-item ul li {
+    margin: 10px 0;
+}
+
+
+.pricing-item .buy-button {
+    display: inline-block;
+    padding: 10px 30px;
+    background-color: #009cea;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 500;
+    margin-top: 20px;
+}
+
+.pricing-item .buy-button:hover {
+    background-color: #007bb5;
+}
+
+.pricing-item:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.pricing-item:hover .buy-button {
+    background-color: #007bb5;
+}
+
+
+.contact {
+  width: 80%;
+  margin: auto;
+  padding: 60px 0;
+}
+
+.contact-content {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+
+.contact-text hr {
+    width: 100px;
+    position: relative;
+    border: 1.5px solid #009cea;
+}
+
+.contact-text {
+    text-align: center;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.submit-button button {
+  padding: 12px;
+  background: #009cea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.submit-button button:hover {
+  background: black;
+}
+
+
+.contact-left {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  flex: 1;
+}
+
+
+.contact-left i {
+    color: #009cea;
+    font-size: 30px;
+}
+
+.contact-left p {
+    font-size: 18px;
+}
+
+.contact-info {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.contact-info h3 {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.contact-info p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+
+.contact-right {
+  flex: 1;
+}
+
+
+.contact-right i {
+    color: #009cea;
+    font-size: 30px;
+}
+
+.contact-right p {
+    font-size: 18px;
+}
+
+.footer {
+  background: #f8f9fa;
+  padding: 60px 0;
+}
+
+.footer-contents {
+  width: 85%;
+  margin: auto;
+
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap; /* makes it responsive */
+}
+
+.footer-content hr {
+    width: 50px;
+    position: relative;
+    border: 1.5px solid #009cea;
+}
+
+.footer-content h3 {
+    text-align: center;
+}
+
+.footer-content ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-content ul li {
+    margin: 10px 0;
+}
+
+.footer-content ul li a {
+    color: black;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 14px;
+}

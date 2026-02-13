@@ -1,0 +1,75 @@
+/* Main section layout */
+.main {
+  display: flex;
+  padding: 50px;
+}
+
+/* Left text area */
+.main-text {
+  width: 50%;
+  padding-right: 50px;
+}
+
+/* Header styling */
+.main-text-header h1 {
+  font-size: 40px;
+  margin: 0;
+}
+
+/* Gradient line */
+.main-text-header hr {
+  height: 5px;
+  width: 200px;
+  border: none;
+  margin: 20px 0;
+  background: linear-gradient(
+    to right,
+    red,
+    orange,
+    yellow,
+    green,
+    blue,
+    indigo,
+    violet
+  );
+}
+
+/* Paragraph */
+.main-text-body p {
+  font-size: 18px;
+  color: gray;
+}
+
+/* Right items container */
+.main-items {
+  width: 50%;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Each column */
+.main-items-left,
+.main-items-right {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Item box */
+.main-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Icon styling */
+.main-item i {
+  font-size: 30px;
+  color: rgb(0, 0, 0);
+}
+
+/* Item title */
+.main-item h3 {
+  font-size: 20px;
+  margin: 0;
+}
